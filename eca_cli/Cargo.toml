@@ -1,0 +1,8 @@
+[package]
+name = "eca_cli"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eca_core = {path = "../eca_core"}
+clap = { version = "4.5.54", features = ["derive"] }
